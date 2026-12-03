@@ -1,0 +1,7 @@
+build/
+jar_input/
+dist/
+installer_output/
+.ibigit/
+*.class
+*.jar
